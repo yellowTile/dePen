@@ -360,6 +360,8 @@ export function processReferenceImage(imageData: ImageData): ProcessedLayers {
   return {
     width,
     height,
+    category: 'universal',
+    loomis: null,
     notan: computeNotan(lum, width, height),
     value3: computeValueGroups(lum, width, height, 3),
     value5: computeValueGroups(lum, width, height, 5),
